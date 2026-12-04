@@ -2,9 +2,9 @@
   "platforms": {
     "Windows": {
       "rc": {
-        "build": 7,
+        "build": 9,
         "version": "1.0.0",
-        "release_page": "https://github.com/kashfargo/super-gwacho-assault-playtests/releases/tag/windows-v1.0.0-build-7"
+        "release_page": "https://github.com/kashfargo/super-gwacho-assault-playtests/releases/tag/windows-v1.0.0-build-9"
       }
     }
   }
