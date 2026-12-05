@@ -6,6 +6,13 @@
         "version": "1.0.0",
         "release_page": "https://github.com/kashfargo/super-gwacho-assault-playtests/releases/tag/windows-v1.0.0-build-9"
       }
+    },
+    "iOS": {
+      "rc": {
+        "build": 2,
+        "version": "1.0.0",
+        "release_page": "https://github.com/kashfargo/super-gwacho-assault-playtests/releases/tag/ipad-v1.0.0-build-2"
+      }
     }
   }
 }
